@@ -1,7 +1,7 @@
 {
-  "versionCode": 4,
-  "versionName": "1.0.3",
+  "versionCode": 5,
+  "versionName": "0.1.0-companion",
   "apk": "AstraClient.apk",
-  "sha256": "3dbdffc019ac704b8832cd29506a05b2e252492d6f3befcaa94e94cd22911170",
-  "notes": "Build baseada diretamente no APK original, com overlay Astra carregado por provider e alterações mínimas."
+  "sha256": "598f5f88f35021731715adffcca249ada2237dd4a87a88d9bd7c00aaca8f258c",
+  "notes": "Primeiro companion Astra separado do Minecraft oficial: bolha arrastável, painel roxo, perfis e preferências persistentes. Não modifica o APK do jogo."
 }
