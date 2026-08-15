@@ -1,7 +1,7 @@
 {
-  "versionCode": 3,
-  "versionName": "1.0.2",
+  "versionCode": 4,
+  "versionName": "1.0.3",
   "apk": "AstraClient.apk",
-  "sha256": "bb0494ef79479361e34edd9f7fc2d983889d9671f9454dad57c65197688ce737",
-  "notes": "Pacote independente com instalação interna para melhorar a compatibilidade do instalador Android."
+  "sha256": "3dbdffc019ac704b8832cd29506a05b2e252492d6f3befcaa94e94cd22911170",
+  "notes": "Build baseada diretamente no APK original, com overlay Astra carregado por provider e alterações mínimas."
 }
