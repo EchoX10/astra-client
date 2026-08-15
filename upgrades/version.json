@@ -1,7 +1,7 @@
 {
-  "versionCode": 2,
-  "versionName": "1.0.1",
+  "versionCode": 3,
+  "versionName": "1.0.2",
   "apk": "AstraClient.apk",
-  "sha256": "94aa24df912a9453839536f2bad6fb1f25b62fb4d8585ecf2760331344715389",
-  "notes": "Pacote independente com.minecraft.astra.client para não conflitar com o Minecraft oficial."
+  "sha256": "bb0494ef79479361e34edd9f7fc2d983889d9671f9454dad57c65197688ce737",
+  "notes": "Pacote independente com instalação interna para melhorar a compatibilidade do instalador Android."
 }
